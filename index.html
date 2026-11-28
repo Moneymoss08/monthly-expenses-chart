@@ -94,14 +94,14 @@
   <header class="top">
     <div class="eyebrow">Money — November 2026 snapshot • Updated Nov 28 — everything included</div>
     <h1>Monthly expenses,<br>mapped out.</h1>
-    <p class="sub">Every bill and subscription you're tracking right now — with the <strong>amount</strong> and the <strong>date it hits</strong>. November includes <strong>Progressive installment 1 posted at $202.40</strong> (Nov 8) — $6 under the scheduled $208.40 — <strong>National Fuel up to $104.87</strong> as heating season starts, and <strong>gas at your $1,100/month average</strong>, still your biggest expense of all. Plus <strong>one-time &amp; periodic bills</strong> shown separately: <strong>school tax installment 2 $345.06 due Nov 30</strong> — the only November item left unpaid. <strong>School tax installment 1 ($345.06)</strong> was counted in October and paid per your word Nov 23 — not counted again here. Water is quarterly — nothing due in November.</p>
+    <p class="sub">Every bill and subscription you're tracking right now — with the <strong>amount</strong> and the <strong>date it hits</strong>. November includes <strong>Progressive installment 1 posted at $202.40</strong> (Nov 8) — $6 under the scheduled $208.40 — and <strong>National Fuel up to $104.87</strong> as heating season starts. Plus <strong>one-time &amp; periodic bills</strong> shown separately: <strong>school tax installment 2 $345.06 due Nov 30</strong> — the only November item left unpaid. <strong>School tax installment 1 ($345.06)</strong> was counted in October and paid per your word Nov 23 — not counted again here. Water is quarterly — nothing due in November. Gas is left off this chart, per your call.</p>
   </header>
 
   <section class="summary" aria-label="Summary">
     <div class="stat">
       <label>November total — everything due this month</label>
-      <div class="big">$2,133.01</div>
-      <p>Recurring $1,787.95 (bills $482.33 + family phones $117.77 + subscriptions $87.85 + gas $1,100.00) + due this month $345.06 (school tax installment 2). 13 expenses counted this month.</p>
+      <div class="big">$1,033.01</div>
+      <p>Recurring $687.95 (bills $482.33 + family phones $117.77 + subscriptions $87.85) + due this month $345.06 (school tax installment 2). 12 expenses counted this month. Gas is not on this chart, per your call.</p>
     </div>
     <div class="stat light">
       <label>Most urgent</label>
@@ -116,34 +116,32 @@
   </section>
 
   <div class="filters" role="group" aria-label="Filter expenses">
-    <button class="active" data-filter="all">All — November $2,133.01</button>
+    <button class="active" data-filter="all">All — November $1,033.01</button>
     <button data-filter="bills">Bills — $482.33</button>
     <button data-filter="family">Family phones — $117.77</button>
     <button data-filter="subs">Subscriptions — $87.85</button>
-    <button data-filter="gas">Gas — $1,100.00</button>
   </div>
-  <p style="margin:-6px 0 14px;color:var(--muted);font-size:13px">Bills $482.33 includes Progressive $202.40 posted Nov 8 (scheduled $208.40), National Grid $105.06, Spectrum Wi-Fi $70.00, and National Fuel $104.87. Subscriptions $87.85 includes Tidal Wavez 🌊 at $43.17 (charged Nov 18). Gas $1,100.00 is your own average — September ran low because your car was down.</p>
+  <p style="margin:-6px 0 14px;color:var(--muted);font-size:13px">Bills $482.33 includes Progressive $202.40 posted Nov 8 (scheduled $208.40), National Grid $105.06, Spectrum Wi-Fi $70.00, and National Fuel $104.87. Subscriptions $87.85 includes Tidal Wavez 🌊 at $43.17 (charged Nov 18).</p>
 
   <!-- BAR CHART -->
   <section class="card" id="chartCard">
     <h2>Where the money goes — everything included</h2>
-    <p>Bar length = amount due this month. Sorted biggest to smallest. November total $2,133.01 — gas at $1,100/mo is still the largest single item (52% of November), ahead of the school tax installment 2 ($345.06) and Progressive ($202.40). School tax installment 1 was counted in October and paid per your word Nov 23 — not counted again. Water is quarterly, nothing due in November.</p>
+    <p>Bar length = amount due this month. Sorted biggest to smallest. November total $1,033.01 — school tax installment 2 ($345.06) is the largest single item, ahead of Progressive ($202.40). School tax installment 1 was counted in October and paid per your word Nov 23 — not counted again. Water is quarterly, nothing due in November. Gas is left off this chart, per your call.</p>
     <div class="bars" id="bars">
-      <div class="bar-row" data-cat="gas"><div class="bar-label">Gas<span>Your average • monthly</span></div><div class="track"><div class="fill gas" style="width:100%"></div></div><div class="bar-amt">$1,100.00</div></div>
-      <div class="bar-row" data-cat="bills"><div class="bar-label">School tax — Installment 2<span>Due Nov 30 • one-time, unpaid</span></div><div class="track"><div class="fill bills" style="width:31.4%"></div></div><div class="bar-amt">$345.06</div></div>
-      <div class="bar-row" data-cat="bills"><div class="bar-label">Progressive<span>Posted Nov 8 • installment 1</span></div><div class="track"><div class="fill bills" style="width:18.4%"></div></div><div class="bar-amt">$202.40</div></div>
-      <div class="bar-row" data-cat="bills"><div class="bar-label">National Grid<span>Due Nov 6 • paid, your word</span></div><div class="track"><div class="fill bills" style="width:9.6%"></div></div><div class="bar-amt">$105.06</div></div>
-      <div class="bar-row" data-cat="bills"><div class="bar-label">National Fuel<span>Due Nov 28 • paid, your word</span></div><div class="track"><div class="fill bills" style="width:9.5%"></div></div><div class="bar-amt">$104.87</div></div>
-      <div class="bar-row" data-cat="bills"><div class="bar-label">Spectrum Wi-Fi<span>Paid Nov 19 • verified</span></div><div class="track"><div class="fill bills" style="width:6.4%"></div></div><div class="bar-amt">$70.00</div></div>
-      <div class="bar-row" data-cat="family"><div class="bar-label">Your phone — via Mom<span>Due 28th • Cash App • paid, your word</span></div><div class="track"><div class="fill family" style="width:5.7%"></div></div><div class="bar-amt">$62.77</div></div>
-      <div class="bar-row" data-cat="family"><div class="bar-label">Child's phone<span>Nov 19 • Cash App</span></div><div class="track"><div class="fill family" style="width:5.0%"></div></div><div class="bar-amt">$55.00</div></div>
-      <div class="bar-row" data-cat="subs"><div class="bar-label">Tidal Wavez 🌊<span>Charged Nov 18 • verified</span></div><div class="track"><div class="fill subs" style="width:3.9%"></div></div><div class="bar-amt">$43.17</div></div>
-      <div class="bar-row" data-cat="subs"><div class="bar-label">LA Fitness<span>Monthly</span></div><div class="track"><div class="fill subs" style="width:1.8%"></div></div><div class="bar-amt">$19.99</div></div>
-      <div class="bar-row" data-cat="subs"><div class="bar-label">Apple Music<span>Monthly</span></div><div class="track"><div class="fill subs" style="width:1.1%"></div></div><div class="bar-amt">$11.99</div></div>
-      <div class="bar-row" data-cat="subs"><div class="bar-label">Netflix<span>Monthly</span></div><div class="track"><div class="fill subs" style="width:0.9%"></div></div><div class="bar-amt">$9.71</div></div>
-      <div class="bar-row" data-cat="subs"><div class="bar-label">iCloud+ 200GB<span>Monthly</span></div><div class="track"><div class="fill subs" style="width:0.3%"></div></div><div class="bar-amt">$2.99</div></div>
+      <div class="bar-row" data-cat="bills"><div class="bar-label">School tax — Installment 2<span>Due Nov 30 • one-time, unpaid</span></div><div class="track"><div class="fill bills" style="width:100%"></div></div><div class="bar-amt">$345.06</div></div>
+      <div class="bar-row" data-cat="bills"><div class="bar-label">Progressive<span>Posted Nov 8 • installment 1</span></div><div class="track"><div class="fill bills" style="width:58.7%"></div></div><div class="bar-amt">$202.40</div></div>
+      <div class="bar-row" data-cat="bills"><div class="bar-label">National Grid<span>Due Nov 6 • paid, your word</span></div><div class="track"><div class="fill bills" style="width:30.4%"></div></div><div class="bar-amt">$105.06</div></div>
+      <div class="bar-row" data-cat="bills"><div class="bar-label">National Fuel<span>Due Nov 28 • paid, your word</span></div><div class="track"><div class="fill bills" style="width:30.4%"></div></div><div class="bar-amt">$104.87</div></div>
+      <div class="bar-row" data-cat="bills"><div class="bar-label">Spectrum Wi-Fi<span>Paid Nov 19 • verified</span></div><div class="track"><div class="fill bills" style="width:20.3%"></div></div><div class="bar-amt">$70.00</div></div>
+      <div class="bar-row" data-cat="family"><div class="bar-label">Your phone — via Mom<span>Due 28th • Cash App • paid, your word</span></div><div class="track"><div class="fill family" style="width:18.2%"></div></div><div class="bar-amt">$62.77</div></div>
+      <div class="bar-row" data-cat="family"><div class="bar-label">Child's phone<span>Nov 19 • Cash App</span></div><div class="track"><div class="fill family" style="width:15.9%"></div></div><div class="bar-amt">$55.00</div></div>
+      <div class="bar-row" data-cat="subs"><div class="bar-label">Tidal Wavez 🌊<span>Charged Nov 18 • verified</span></div><div class="track"><div class="fill subs" style="width:12.5%"></div></div><div class="bar-amt">$43.17</div></div>
+      <div class="bar-row" data-cat="subs"><div class="bar-label">LA Fitness<span>Monthly</span></div><div class="track"><div class="fill subs" style="width:5.8%"></div></div><div class="bar-amt">$19.99</div></div>
+      <div class="bar-row" data-cat="subs"><div class="bar-label">Apple Music<span>Monthly</span></div><div class="track"><div class="fill subs" style="width:3.5%"></div></div><div class="bar-amt">$11.99</div></div>
+      <div class="bar-row" data-cat="subs"><div class="bar-label">Netflix<span>Monthly</span></div><div class="track"><div class="fill subs" style="width:2.8%"></div></div><div class="bar-amt">$9.71</div></div>
+      <div class="bar-row" data-cat="subs"><div class="bar-label">iCloud+ 200GB<span>Monthly</span></div><div class="track"><div class="fill subs" style="width:0.9%"></div></div><div class="bar-amt">$2.99</div></div>
     </div>
-    <div class="legend"><span><i class="dot" style="background:var(--gas)"></i>Gas</span><span><i class="dot" style="background:var(--teal)"></i>Bills &amp; insurance</span><span><i class="dot" style="background:var(--amber)"></i>Family phones</span><span><i class="dot" style="background:var(--slate)"></i>Subscriptions</span></div>
+    <div class="legend"><span><i class="dot" style="background:var(--teal)"></i>Bills &amp; insurance</span><span><i class="dot" style="background:var(--amber)"></i>Family phones</span><span><i class="dot" style="background:var(--slate)"></i>Subscriptions</span></div>
   </section>
 
   <!-- TIMELINE -->
@@ -165,11 +163,6 @@
   <section class="card" id="detailCard">
     <h2>All expenses — dates &amp; prices</h2>
     <p>Tap a filter above to focus on one group.</p>
-
-    <div class="group" data-cat="gas">
-      <div class="group-title">Gas — $1,100.00</div>
-      <article class="expense"><div><h3>Gas <span class="pill gas">Your average</span></h3><div class="meta"><strong>$1,100/month is your own average</strong> (you confirmed it Oct 14) — not a single month's actual total • September ran low at <strong>$326.42</strong> in gas-station charges because your car was down; July was <strong>$1,189.57</strong> and August <strong>$1,104.81</strong> • Those monthly figures come from gas-station charges on your linked accounts, so they include anything bought inside the store too — the bank can't split fuel from snacks • At $1,100, gas is <strong>52% of November's $2,133.01 total</strong> — still the biggest single item, just ahead of all other November expenses combined ($1,033.01)</div></div><div class="price"><b>$1,100.00</b><span>per month • your average</span></div></article>
-    </div>
 
     <div class="group" data-cat="bills">
       <div class="group-title">Bills &amp; Insurance — $482.33</div>
@@ -198,19 +191,19 @@
   <!-- ONE-TIME & PERIODIC -->
   <section class="card" id="periodicCard">
     <h2>One-time &amp; periodic bills — due in full in their due month</h2>
-    <p>School tax installment 2 ($345.06, due Nov 30) is counted in November's $2,133.01 total — it's the only November item left unpaid. Installment 1 was counted in October and paid per your word Nov 23 — not counted again. Water is quarterly, nothing due in November.</p>
+    <p>School tax installment 2 ($345.06, due Nov 30) is counted in November's $1,033.01 total — it's the only November item left unpaid. Installment 1 was counted in October and paid per your word Nov 23 — not counted again. Water is quarterly, nothing due in November.</p>
 
     <div class="group" data-cat="periodic">
       <div class="group-title">Due now &amp; upcoming</div>
       <article class="expense"><div><h3>School tax — Installment 2 <span class="pill" style="background:#fee2e2;color:#b91c1c">Unpaid</span> <span class="pill">In November's total</span></h3><div class="meta"><strong>$345.06 due Mon Nov 30, 2026.</strong> Second installment of the 2026-2027 school tax ($690.12 total for the year) — the only November item left.</div></div><div class="price"><b>$345.06</b><span>due Nov 30</span></div></article>
-      <article class="expense"><div><h3>School tax — Installment 1 <span class="pill">Paid — your word</span> <span class="pill">Counted in October</span></h3><div class="meta">Was due Aug 31, 2026 (overdue) — <strong>paid per your word Nov 23</strong>. Counted in October's $2,225.03 total, so it is not counted again in November.</div></div><div class="price"><b>$345.06</b><span>paid Nov 23, your word</span></div></article>
+      <article class="expense"><div><h3>School tax — Installment 1 <span class="pill">Paid — your word</span> <span class="pill">Counted in October</span></h3><div class="meta">Was due Aug 31, 2026 (overdue) — <strong>paid per your word Nov 23</strong>. Counted in October's total, so it is not counted again in November.</div></div><div class="price"><b>$345.06</b><span>paid Nov 23, your word</span></div></article>
       <article class="expense"><div><h3>Water <span class="pill">Nothing due in November</span> <span class="pill">Counted in October</span></h3><div class="meta">Niagara Falls Water Board • Quarterly • <strong>$147.02 paid Oct 19</strong> (due Oct 20) — counted in October's total. Nothing due in November.</div></div><div class="price"><b>$147.02</b><span>paid Oct 19</span></div></article>
     </div>
   </section>
 
-  <div class="note"><strong>What changed in this update:</strong> November total is <strong>$2,133.01</strong>, down <strong>$92.02</strong> from October's $2,225.03. School tax installment 1 ($345.06) and water ($147.02) were counted in October and drop out of November; <strong>installment 2 ($345.06, due Nov 30)</strong> lands in November instead — and it's the only item left unpaid. <strong>National Fuel jumped $43.87 → $104.87</strong> as heating season starts. <strong>Progressive posted $202.40 on Nov 8</strong>, $6 under the scheduled $208.40. <strong>Spectrum $70 paid Nov 19</strong> (verified). <strong>Verified paid/posted:</strong> Spectrum $70 (Nov 19), Progressive $202.40 (Nov 8), Tidal Wavez $43.17 (Nov 18). <strong>Paid per your word (not yet in bank data as of Nov 23):</strong> National Grid $105.06, National Fuel $104.87, mom's phone $62.77. Child's $55 Cash App went out Nov 19 — amount and channel match, not yet confirmed by you. <strong>Gas stays $1,100 separate</strong> — 52% of November's total.</div>
+  <div class="note"><strong>What changed in this update:</strong> November total is <strong>$1,033.01</strong> — down <strong>$92.02</strong> from October's $1,125.03 on a like-for-like basis (October's published $2,225.03 included a gas figure that is no longer on the chart, per your call). School tax installment 1 ($345.06) and water ($147.02) were counted in October and drop out of November; <strong>installment 2 ($345.06, due Nov 30)</strong> lands in November instead — and it's the only item left unpaid. <strong>National Fuel jumped $43.87 → $104.87</strong> as heating season starts. <strong>Progressive posted $202.40 on Nov 8</strong>, $6 under the scheduled $208.40. <strong>Spectrum $70 paid Nov 19</strong> (verified). <strong>Verified paid/posted:</strong> Spectrum $70 (Nov 19), Progressive $202.40 (Nov 8), Tidal Wavez $43.17 (Nov 18). <strong>Paid per your word (not yet in bank data as of Nov 23):</strong> National Grid $105.06, National Fuel $104.87, mom's phone $62.77. Child's $55 Cash App went out Nov 19 — amount and channel match, not yet confirmed by you.</div>
 
-  <p class="footer"><strong>Verified vs your word:</strong> Spectrum $70 (paid Nov 19), Progressive $202.40 (posted Nov 8), Tidal Wavez $43.17 (charged Nov 18) are verified in bank data. National Grid $105.06, National Fuel $104.87, and mom's $62.77 phone bill are paid per your word Nov 23 — not yet in bank data as of the Nov 23 check. Child's $55 Cash App payment went out Nov 19 (amount and channel match) — not yet confirmed by you. <strong>Progressive dates:</strong> installment 1 posted $202.40 Nov 8 (authorized Nov 6) — $6 under the scheduled $208.40; remaining balance and installments 2–5 dates unconfirmed — check the Progressive app. <strong>Gas:</strong> $1,100/month is your own average, confirmed Oct 14 — September ran low because your car was down, and gas-station charges include in-store purchases the bank can't separate from fuel. <strong>School tax:</strong> installment 1 ($345.06) counted in October and paid per your word Nov 23 — not double-counted; installment 2 ($345.06) counts in November and is due Mon Nov 30. Snapshot updated Nov 28, 2026.</p>
+  <p class="footer"><strong>Verified vs your word:</strong> Spectrum $70 (paid Nov 19), Progressive $202.40 (posted Nov 8), Tidal Wavez $43.17 (charged Nov 18) are verified in bank data. National Grid $105.06, National Fuel $104.87, and mom's $62.77 phone bill are paid per your word Nov 23 — not yet in bank data as of the Nov 23 check. Child's $55 Cash App payment went out Nov 19 (amount and channel match) — not yet confirmed by you. <strong>Progressive dates:</strong> installment 1 posted $202.40 Nov 8 (authorized Nov 6) — $6 under the scheduled $208.40; remaining balance and installments 2–5 dates unconfirmed — check the Progressive app. <strong>School tax:</strong> installment 1 ($345.06) counted in October and paid per your word Nov 23 — not double-counted; installment 2 ($345.06) counts in November and is due Mon Nov 30. Gas is not on this chart, per your call. Snapshot updated Nov 28, 2026.</p>
 </div>
 <script>
   var btns=document.querySelectorAll('.filters button');
